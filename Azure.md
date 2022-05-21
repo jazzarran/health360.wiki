@@ -6,7 +6,7 @@ _**Note:** Deployment specific to a QA environment. Same steps w/ naming updates
 * `az account set --subscription <enter-subscription-id>`<br/>
 * `az group list --output table`<br/>
 * `az group create --name rg-HEALTH360-QA --location westus`<br/>
-* `az ad sp create-for-rbac --name “HEALTH360-GITHUB-APP-QA” --role contributor --scopes /<enter-subscription-id>/resourceGroups/rg-HEALTH360-QA --sdk-auth` 
+* `az ad sp create-for-rbac --name “HEALTH360-GITHUB-APP-QA” --role contributor --scopes /subscriptions/<enter-subscription-id>/resourceGroups/rg-HEALTH360-QA --sdk-auth` 
 * _Store credentials json that is output in previous step_<br/>
 <br/>
 
