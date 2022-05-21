@@ -5,14 +5,22 @@
 * `az account set --subscription <enter-subscription-id>`<br/>
 * `az group list --output table`<br/>
 * `az group create --name rg-HEALTH360-QA --location westus`<br/>
-* `az ad sp create-for-rbac --name “HEALTH360-GITHUB-APP-QA” --role contributor --scopes /<enter-subscription-id>/resourceGroups/rg-HEALTH360-QA --sdk-auth`<br/>
+* `az ad sp create-for-rbac --name “HEALTH360-GITHUB-APP-QA” --role contributor --scopes /<enter-subscription-id>/resourceGroups/rg-HEALTH360-QA --sdk-auth` 
+* _store credentials json that is output in previous step_<br/>
 <br/>
-> Generate SSH Keys for VM
-* `tbd`<br/>
-* `tbd`<br/>
-> Store configurations and secrets in GitHub
-* `tbd`<br/>
-* `tbd`<br/>
+
+> Login to Azure Cloud Shell and generate SSH Keys for VM(s)<br/>
+* `ssh-keygen -m PEM -t rsa -b 4096 -C “qa-vm” -f ~/.ssh/qa-vm-key -N <enter_passphrase>`<br/>
+* `cat ~/.ssh/qa-vm-key.pub`<br/>
+* _store public key value that is output in previous step_ 
+
+<br/>
+
+> Store configurations and secrets in GitHub Secrets (under health360-infrastructure repository Settings)<br/>
+* `AZURE_CREDENTIALS_QA`<br/>
+* `AZURE_RG_QA`<br/>
+* `AZURE_SUBSCRIPTION_QA`<br/>
+* `AZURE_VM_SSH_KEY_QA`<br/>
 
 
 
