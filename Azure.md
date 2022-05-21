@@ -19,7 +19,7 @@
 > Store configurations and secrets in GitHub Secrets (under health360-infrastructure repository Settings)<br/>
 * `AZURE_CREDENTIALS_QA` (Enter credentials json from previous step)<br/>
 * `AZURE_RG_QA` (Enter rg-HEALTH360-QA)<br/>
-* `AZURE_SUBSCRIPTION_QA` (Enter <subscription-id>)<br/>
+* `AZURE_SUBSCRIPTION_QA` (Enter Azure subscription-id)<br/>
 * `AZURE_VM_SSH_KEY_QA` (Enter public key value from previous step)<br/>
 
 
