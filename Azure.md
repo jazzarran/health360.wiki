@@ -21,7 +21,7 @@ _**Note:** Deployment specific to a QA environment. Same steps w/ naming updates
 * `AZURE_CREDENTIALS_QA` (Enter credentials json from previous step)<br/>
 * `AZURE_RG_QA` (Enter rg-HEALTH360-QA)<br/>
 * `AZURE_SUBSCRIPTION_QA` (Enter Azure subscription-id)<br/>
-* `AZURE_VM_SSH_KEY_QA` (Enter public key value from previous step)<br/><br/>
+* `AZURE_VM_SSH_KEY_QA` (Enter public key value from previous step)<br/>
 * _Refer to screenshot below_
 
 **DEPLOYMENT**<br/>
