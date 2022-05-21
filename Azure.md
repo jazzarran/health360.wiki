@@ -24,6 +24,16 @@
 
 ![image](https://user-images.githubusercontent.com/10620142/169643094-cb6f8674-ecc8-44cc-bae5-9b995907cb27.png)
 
+**DEPLOYMENT**<br/>
+> Run workflow 'Deploy QA Environment'
+
+![image](https://user-images.githubusercontent.com/10620142/169643406-a4b3f88c-a84f-4947-acd5-c36f00b22ee3.png)
+
+> Verify deployment on Azure Portal 
+
+> Verify login to VM using SSH
+* `todo`
+* `todo`
 
 
 
