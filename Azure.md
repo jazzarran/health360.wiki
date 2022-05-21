@@ -22,5 +22,8 @@
 * `AZURE_SUBSCRIPTION_QA` (Enter Azure subscription-id)<br/>
 * `AZURE_VM_SSH_KEY_QA` (Enter public key value from previous step)<br/>
 
+![image](https://user-images.githubusercontent.com/10620142/169643094-cb6f8674-ecc8-44cc-bae5-9b995907cb27.png)
+
+
 
 
