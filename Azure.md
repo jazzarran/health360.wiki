@@ -1,5 +1,5 @@
 **PRE-REQUISITE STEPS**<br/><br/>
-_**Note:** Deployment steps specific to a QA environment. Same steps (with appropriate naming updates) will apply for UAT or PROD or any other environments._
+_**Note:** Deployment specific to a QA environment. Same steps w/ naming updates will apply for UAT or PROD or any other environments._
 > Create new Resource Group and Azure AD App Registration (required for GitHub Action to deploy)
 * `az login`<br/>
 * `az account list --output table`<br/>
