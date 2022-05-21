@@ -7,13 +7,13 @@ _**Note:** Deployment specific to a QA environment. Same steps w/ naming updates
 * `az group list --output table`<br/>
 * `az group create --name rg-HEALTH360-QA --location westus`<br/>
 * `az ad sp create-for-rbac --name “HEALTH360-GITHUB-APP-QA” --role contributor --scopes /subscriptions/<enter-subscription-id>/resourceGroups/rg-HEALTH360-QA --sdk-auth` 
-* _Store credentials json that is output in previous step_<br/>
+* _Note credentials json that is output for subsequent step_<br/>
 <br/>
 
 > Login to Azure Cloud Shell and generate SSH Keys for VM(s)<br/>
 * `ssh-keygen -m PEM -t rsa -b 4096 -C “qa-vm” -f ~/.ssh/qa-vm-key -N <enter_passphrase>`<br/>
 * `cat ~/.ssh/qa-vm-key.pub`<br/>
-* _Store public key value that is output in previous step_ 
+* _Store public key value that is output for subsequent step_ 
 
 <br/>
 
