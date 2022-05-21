@@ -35,6 +35,7 @@ _**Note:** Deployment specific to a QA environment. Same steps w/ naming updates
 
 > Verify login to VM using SSH
 * `ssh -i ~/.ssh/qa-vm-key vmadminqa@<vm-public-ip-address>`
+* `sudo systemctl status docker`
 <br/>
 
 ***
@@ -46,6 +47,11 @@ _**Note:** Deployment specific to a QA environment. Same steps w/ naming updates
 ![image](https://user-images.githubusercontent.com/10620142/169643406-a4b3f88c-a84f-4947-acd5-c36f00b22ee3.png)
 
 ***
+
+<img width="812" alt="image" src="https://user-images.githubusercontent.com/10620142/169645106-0e16c46e-c9cc-4ed1-990a-5ee82a7cb1c5.png">
+
+***
+
 
 
 
