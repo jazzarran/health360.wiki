@@ -32,8 +32,7 @@
 <br/>
 
 > Verify login to VM using SSH
-* `todo`
-* `todo`
+* `ssh -i ~/.ssh/qa-vm-key vmadminqa@<vm-public-ip-address>`
 <br/>
 
 ***
