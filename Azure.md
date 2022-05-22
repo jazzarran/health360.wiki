@@ -10,10 +10,11 @@ _**Note:** Deployment specific to a QA environment. Same steps w/ naming updates
 * _Note credentials json that is output for subsequent step_<br/>
 <br/>
 
-> Login to Azure Cloud Shell and generate SSH Keys for VM(s)<br/>
+> Generate SSH Keys for your VM(s) from Cloud Shell or your local machine<br/>
 * `ssh-keygen -m PEM -t rsa -b 4096 -C “qa-vm” -f ~/.ssh/qa-vm-key -N <enter_passphrase>`<br/>
 * `cat ~/.ssh/qa-vm-key.pub`<br/>
-* _Store public key value that is output for subsequent step_ 
+* `cat ~/.ssh/qa-vm-key`<br/>
+* _Store private and public key value that is output for subsequent steps_ 
 
 <br/>
 
@@ -21,7 +22,8 @@ _**Note:** Deployment specific to a QA environment. Same steps w/ naming updates
 * `AZURE_CREDENTIALS_QA` (Enter credentials json from previous step)<br/>
 * `AZURE_RG_QA` (Enter rg-HEALTH360-QA)<br/>
 * `AZURE_SUBSCRIPTION_QA` (Enter Azure subscription-id)<br/>
-* `AZURE_VM_SSH_KEY_QA` (Enter public key value from previous step)<br/>
+* `AZURE_VM_SSH_PUBLIC_KEY_QA` (Enter public key value from previous step)<br/>
+* `AZURE_VM_SSH_PRIVATE_KEY_QA` (Enter private key value from previous step)<br/>
 * _Refer to screenshot below_
 
 **DEPLOYMENT**<br/>
