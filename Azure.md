@@ -7,7 +7,7 @@ Steps below assume you have have an active Azure account and subscription._
 * `az account set --subscription <enter-subscription-id>`<br/>
 * `az group list --output table`<br/>
 * `az group create --name rg-HEALTH360-QA --location westus`<br/>
-* `az ad sp create-for-rbac --name “HEALTH360-GITHUB-APP-QA” --role contributor --scopes /subscriptions/<enter-subscription-id>/resourceGroups/rg-HEALTH360-QA --years 2 --sdk-auth` 
+* `az ad sp create-for-rbac --name HEALTH360-GITHUB-APP-QA --role contributor --scopes /subscriptions/<enter-subscription-id>/resourceGroups/rg-HEALTH360-QA --years 2 --sdk-auth` 
 * _Note credentials json that is output for subsequent step_<br/>
 <br/>
 
