@@ -11,7 +11,7 @@ _**Note:** Deployment specific to a QA environment. Same steps w/ naming updates
 <br/>
 
 > Generate SSH Keys for your VM(s) from Cloud Shell or your local machine<br/>
-* `ssh-keygen -m PEM -t rsa -b 4096 -C “qa-vm” -f ~/.ssh/qa-vm-key -N <enter_passphrase>`<br/>
+* `ssh-keygen -m PEM -t rsa -b 4096 -C “qa-vm” -f ~/.ssh/qa-vm-key -N ''`<br/>
 * `cat ~/.ssh/qa-vm-key.pub`<br/>
 * `cat ~/.ssh/qa-vm-key`<br/>
 * _Store private and public key value that is output for subsequent steps_ 
