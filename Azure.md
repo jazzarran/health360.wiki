@@ -25,7 +25,7 @@ _**Note:** Deployment specific to a QA environment. Same steps w/ naming updates
 * `AZURE_VM_SSH_PRIVATE_KEY_QA` (Enter private key value from previous step)<br/>
 * _Refer to screenshot below_
 
-**DEPLOYMENT**<br/>
+**INFRASTRUCTURE DEPLOYMENT**<br/>
 > Run workflow 'Deploy QA Environment'<br/>
 * _Refer to screenshot below_
 <br/>
