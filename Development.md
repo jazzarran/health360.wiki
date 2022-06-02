@@ -26,10 +26,17 @@
 > Import Codebase and Build
 
 **Note:** Steps below require a GitHub account and access to the health360-* repositories.
-* `git config credential.helper store`<br/>
-* `git config --global credential.helper store`<br/>
-* `git config --global user.name "your username"`<br/>
-* `git config --global user.password "your password"`<br/>
-* `git clone https://github.com/jazzarran/health360-parent.git`<br/>
-* `cd health360-parent`<br/>
-* `sh git-clone-all.sh`<br/>
+* Clone Repositories<br/>
+ `git config credential.helper store`<br/>
+ `git config --global credential.helper store`<br/>
+ `git config --global user.name "your github username"`<br/>
+ `git config --global user.password "your github PAT token"`<br/>
+ `git clone https://github.com/jazzarran/health360-parent.git`<br/>
+ `cd health360-parent`<br/>
+ `sh git-clone-all.sh`<br/>
+
+* Build<br/>
+ `mvn clean compile` -- compile only --<br/>
+ `mvn clean test` -- compile and run unit tests --<br/>
+ `mvn clean package` -- build jar artifact --<br/>
+ `mvn clean install` -- build image and push to local docker repository --<br/>
