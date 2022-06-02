@@ -25,8 +25,8 @@
    `git --version`<br/><br/>
 > Import Codebase and Build
 
-**Note:** Steps below require a GitHub account and access to the health360* repositories.
-* `git config credential.helper store<br/>
+**Note:** Steps below require a GitHub account and access to the health360-* repositories.
+* `git config credential.helper store`<br/>
 * `git config --global credential.helper store`<br/>
 * `git config --global user.name "your username"`<br/>
 * `git config --global user.password "your password"`<br/>
