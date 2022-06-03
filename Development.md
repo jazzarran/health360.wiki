@@ -50,3 +50,25 @@
   | --- | --- |
   | OpenAPI URL (Organization Service) | http://localhost:8000/organization-service/swagger-ui.html |
   | OpenAPI URL (Provider Service) | TBD |
+
+***
+**COMMANDS CHEATSHEET**<br/>
+> **DOCKER**<br/>
+
+* Standard<br/> 
+  `docker-compose up -d`<br/>
+  `docker-compose -f docker-compose-custom.yml up`<br/>
+  `docker ps`<br/>
+  `docker stop $(docker ps -a -q)`<br/>
+  `docker rm $(docker ps -a -q)`<br/>
+  `docker system prune -a`<br/> 
+
+* Docker install on Linux<br/>
+  `yum update -y`<br/>
+  `yum install docker -y`<br/>
+  `usermod -aG docker ec2-user`<br/>
+  `systemctl enable docker`<br/>
+  `service docker start`<br/>
+  `service docker status`<br/>
+  
+
