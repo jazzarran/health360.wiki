@@ -39,8 +39,7 @@
  `mvn clean compile` -- compile only --<br/>
  `mvn clean test` -- compile and run unit tests --<br/>
  `mvn clean package` -- build jar artifact --<br/>
- `mvn clean install` -- build image and push to local docker repository --<br/>
-
+ `mvn clean install` -- build image and push to local docker repository --<br/><br/>
 
 > **Run and Validate**<br/>
  
