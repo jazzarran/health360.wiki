@@ -1,6 +1,6 @@
 **SETUP DEV LOCAL ENVIRONMENT**<br/>
 <br/>_**Note:** The steps below are illustrated on MacOS. The steps will be the same/similar for Windows or Linux based OSes._
-> Install Docker, Git, Java and Maven
+> **Install Docker, Git, Java and Maven**
 * Install Docker from https://docs.docker.com/docker-for-mac/install/<br/>
 * Increase memory allocated for Docker to an appropriate value (minimum 4GB - recommended 8GB)<br/>
       <br/>&nbsp;&nbsp;&nbsp;<img width="589" alt="image" src="https://user-images.githubusercontent.com/10620142/171439777-87fb419f-d55d-4a6d-9eb7-2863a7b30b07.png">
@@ -23,7 +23,7 @@
    `java -version`<br/>
    `mvn -version`<br/>
    `git --version`<br/><br/>
-> Import Codebase and Build
+> **Import Codebase and Build**
 
 **Note:** Steps below require a GitHub account and access to the health360-* repositories.
 * Clone Repositories<br/>
@@ -40,3 +40,14 @@
  `mvn clean test` -- compile and run unit tests --<br/>
  `mvn clean package` -- build jar artifact --<br/>
  `mvn clean install` -- build image and push to local docker repository --<br/>
+
+
+> **Run and Validate**<br/>
+ 
+`docker-compose up | down | restart`<br/>
+  
+
+  | Access Type | URL |
+  | --- | --- |
+  | OpenAPI URL (Organization Service) | http://localhost:8000/organization-service/swagger-ui.html |
+  | OpenAPI URL (Provider Service) | TBD |
