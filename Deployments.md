@@ -1,2 +1,2 @@
-### [DEPLOY ON AZURE](https://github.com/jazzarran/health360-wiki/wiki/Azure)
-### [DEPLOY ON AWS](https://github.com/jazzarran/health360-wiki/wiki/AWS)
+### [Deploy on AZURE](https://github.com/jazzarran/health360-wiki/wiki/Deploy-on-AWS)
+### [Deploy on AWS](https://github.com/jazzarran/health360-wiki/wiki/Deploy-on-AZURE)
