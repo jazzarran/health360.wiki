@@ -25,7 +25,7 @@
    `git --version`<br/><br/>
 > **Import Codebase and Build**
 
-**Note:** Steps below require a GitHub account and access to the health360-* repositories.
+**Note:** Steps below require a GitHub account and access to the health360-* repositories (see https://github.com/jazzarran?tab=repositories&q=health360)
 * Clone Repositories<br/>
  `git config credential.helper store`<br/>
  `git config --global credential.helper store`<br/>
