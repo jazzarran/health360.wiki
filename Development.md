@@ -33,7 +33,7 @@
  `git config --global user.password "your github PAT token"`<br/>
  `git clone https://github.com/jazzarran/health360.git`<br/>
  `cd health360`<br/>
- `sh ./git-clone-all.sh`<br/>
+ `sh git-clone-all.sh`<br/>
 
 * Build<br/>
  `mvn clean compile` -- compile only --<br/>
