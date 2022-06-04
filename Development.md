@@ -31,9 +31,9 @@
  `git config --global credential.helper store`<br/>
  `git config --global user.name "your github username"`<br/>
  `git config --global user.password "your github PAT token"`<br/>
- `git clone https://github.com/jazzarran/health360-parent.git`<br/>
- `cd health360-parent`<br/>
- `sh git-clone-all.sh`<br/>
+ `git clone https://github.com/jazzarran/health360.git`<br/>
+ `cd health360`<br/>
+ `sh ./git-clone-all.sh`<br/>
 
 * Build<br/>
  `mvn clean compile` -- compile only --<br/>
