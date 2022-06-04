@@ -1,1 +1,1 @@
-## [Initial Provisioning](https://github.com/jazzarran/health360-wiki/wiki/Initial-Deployment)
+## [Initial Provisioning](https://github.com/jazzarran/health360-wiki/wiki/Initial-Provisioning)
