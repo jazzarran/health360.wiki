@@ -47,7 +47,11 @@ _**Note:** Deployment specific to a QA environment. Same steps w/ naming updates
 
 ***
 
-![image](https://user-images.githubusercontent.com/10620142/169643094-cb6f8674-ecc8-44cc-bae5-9b995907cb27.png)
+<img width="1381" alt="image" src="https://user-images.githubusercontent.com/10620142/172044073-d23b2977-3cb2-4373-adb8-551cf8533093.png">
+
+***
+
+<img width="1105" alt="image" src="https://user-images.githubusercontent.com/10620142/172044146-ae022a47-51c6-4476-b0f4-158c131ea6fe.png">
 
 ***
 
