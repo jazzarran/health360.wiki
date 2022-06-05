@@ -55,6 +55,10 @@ _**Note:** Deployment specific to a QA environment. Same steps w/ naming updates
 
 ***
 
+<img width="789" alt="image" src="https://user-images.githubusercontent.com/10620142/172044205-6830cc39-5ab9-4005-a2e5-744a35d4895a.png">
+
+***
+
 ![image](https://user-images.githubusercontent.com/10620142/169643406-a4b3f88c-a84f-4947-acd5-c36f00b22ee3.png)
 
 ***
