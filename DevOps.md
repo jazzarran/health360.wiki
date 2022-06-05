@@ -1,2 +1,2 @@
-## [Deployment (Infrastructure)](https://github.com/jazzarran/health360-wiki/wiki/Initial-Provisioning)
-## [Deployment (Applications)](https://github.com/jazzarran/health360-wiki/wiki/Deployments)
+## [Deployment (Infrastructure)](https://github.com/jazzarran/health360/wiki/Deployment-(Infrastructure))
+## [Deployment (Applications)](https://github.com/jazzarran/health360/wiki/Deployment-(Applications))
