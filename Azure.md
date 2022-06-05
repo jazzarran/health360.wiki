@@ -18,11 +18,17 @@ _**Note:** Deployment specific to a QA environment. Same steps w/ naming updates
 
 <br/>
 
-> Store configurations and secrets in GitHub Secrets (under health360-infrastructure repository Settings)<br/>
-* `AZURE_CREDENTIALS_QA` (Enter credentials json from previous step)<br/>
-* `AZURE_SUBSCRIPTION_QA` (Enter Azure subscription-id)<br/>
-* `AZURE_VM_SSH_PUBLIC_KEY_QA` (Enter public key value from previous step)<br/>
-* `AZURE_VM_SSH_PRIVATE_KEY_QA` (Enter private key value from previous step)<br/>
+> Create GitHub Environments (under _health360_ repository)<br/>
+*  QA | UAT | PROD<br/>
+* _Refer to screenshot below_
+
+> Create / Store GitHub secrets for each Environment<br/>
+* `AZURE_CREDENTIALS` (Enter credentials json from previous step)<br/>
+* `AZURE_SUBSCRIPTION` (Enter Azure subscription-id)<br/>
+* `AZURE_VM_IP_ADDRESS` (Enter VM's public IP value post infrastructure deployment)<br/>
+* `AZURE_VM_SSH_PUBLIC_KEY` (Enter ssh public key value from previous step)<br/>
+* `AZURE_VM_SSH_PRIVATE_KEY` (Enter ssh private key value from previous step)<br/>
+* `GIT_ACCESS_TOKEN` (Create and enter GitHub PAT token with _workflow_, _write:packages_ and _read:packages_ permissions - https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token)<br/>
 * _Refer to screenshot below_
 
 **INFRASTRUCTURE DEPLOYMENT**<br/>
