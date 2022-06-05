@@ -22,6 +22,8 @@ _**Note:** Deployment specific to a QA environment. Same steps w/ naming updates
 *  QA | UAT | PROD<br/>
 * _Refer to screenshot below_
 
+<br/>
+
 > Create / Store GitHub secrets for each Environment<br/>
 * `AZURE_CREDENTIALS` (Enter credentials json from previous step)<br/>
 * `AZURE_SUBSCRIPTION` (Enter Azure subscription-id)<br/>
