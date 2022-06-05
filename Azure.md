@@ -44,6 +44,10 @@ _**Note:** Deployment specific to a QA environment. Same steps w/ naming updates
 * _Refer to screenshot below_
 <br/>
 
+> Verify new resources on Azure Portal<br/>
+* _Refer to screenshot below_
+<br/>
+
 > Verify login to VM using SSH
 * `ssh -i ~/.ssh/qa-vm-key vmadminqa@<vm-public-ip-address>`
 * `sudo systemctl status docker`
@@ -71,7 +75,9 @@ _**Note:** Deployment specific to a QA environment. Same steps w/ naming updates
 
 ***
 
+<img width="1344" alt="image" src="https://user-images.githubusercontent.com/10620142/172044434-023c8830-48fe-4400-afc1-e316512bb888.png">
 
+***
 
 
 
