@@ -33,6 +33,8 @@ _**Note:** Deployment specific to a QA environment. Same steps w/ naming updates
 * `GIT_ACCESS_TOKEN` (Create and enter GitHub PAT token with _workflow_, _write:packages_ and _read:packages_ permissions https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token)<br/>
 * _Refer to screenshot below_
 
+<br/>
+
 **INFRASTRUCTURE DEPLOYMENT**<br/>
 > Run workflow 'Deploy QA Environment'<br/>
 * _Refer to screenshot below_
