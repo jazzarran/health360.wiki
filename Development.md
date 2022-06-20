@@ -48,8 +48,9 @@
 
   | Access Type | URL |
   | --- | --- |
-  | OpenAPI URL (Organization Service) | http://localhost:8000/organization-service/swagger-ui.html |
-  | OpenAPI URL (Provider Service) | TBD |
+  | OpenAPI URL (Tenant Service) | http://localhost:8000/tenant-service/swagger-ui.html |
+  | OpenAPI URL (Admin Service) | TBD |
+  | OpenAPI URL (ADT Service) | TBD |
 
 ***
 **COMMANDS CHEATSHEET**<br/>
