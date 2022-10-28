@@ -11,6 +11,7 @@
 * `cd /`<br/>
 * `cd ~username`<br/>
 * `cd -`<br/>
+> Basic
 * ``<br/>
 * ``<br/>
 * ``<br/>
