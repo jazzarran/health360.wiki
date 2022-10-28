@@ -36,6 +36,16 @@
 * `rm -r myDir1` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -- recursively delete subdirectories<br/>
 * `rm -i myDir1` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -- interactively i.e. with prompt delete<br/>
 * `rm -f myDir1` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -- force delete i.e. opposite of interactive<br/>
-* `rm -rf myDir1`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -- mix<br/>
+* `rm -rf myDir1`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -- mix<br/><br/>
+* `touch file9.dat file99.dat file888.dat 888.dat file999.dat File.dat file9999.dot`<br/>
+* `ls file*` &nbsp; -- <br/>
+* `ls file*.dat` &nbsp; -- <br/>
+* `ls file???.dat` &nbsp; -- <br/>
+* `ls file[0-9][0-9][0-9].dat` &nbsp; -- <br/>
+* `ls [[:upper:]]*` &nbsp; -- <br/>
+* `ls *[![:digit:]]` &nbsp; -- <br/>
+* `ls [[:lower:]888]*` &nbsp; -- <br/>
+
+
 
 
