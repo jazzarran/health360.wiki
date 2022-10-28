@@ -12,14 +12,14 @@
 * `cd ~username`<br/>
 * `cd -`<br/>
 > List
-* `ls -a`    -- list all files including hidden files<br/>
-* `ls -A`    -- same as previos but skips listing the current and parent directory<br/>
-* `ls -h`    -- human readable<br/>
-* `ls -l`    -- long format<br/>
-* `ls -r`    -- reverse alphabetical order<br/>
-* `ls -S`    -- sort by size<br/>
-* `ls -t`    -- sort by modification time<br/>
-* `ls -Alt`  -- mix and sort by time modified<br/>
-* `ls -Altr` -- mix and sort by time modified reversed<br/>
-* `ls -AlS`  -- mix and sort by size<br/>
-* `ls -AlSr` -- mix and sort by size reversed<br/>
+* `ls -a` &nbsp;&nbsp;&nbsp;-- list all files including hidden files<br/>
+* `ls -A` &nbsp;&nbsp;&nbsp;-- same as previos but skips listing the current and parent directory<br/>
+* `ls -h` &nbsp;&nbsp;&nbsp;-- human readable<br/>
+* `ls -l` &nbsp;&nbsp;&nbsp;-- long format<br/>
+* `ls -r` &nbsp;&nbsp;&nbsp;-- reverse alphabetical order<br/>
+* `ls -S` &nbsp;&nbsp;&nbsp;-- sort by size<br/>
+* `ls -t` &nbsp;&nbsp;&nbsp;-- sort by modification time<br/>
+* `ls -Alt` &nbsp;&nbsp; -- mix and sort by time modified<br/>
+* `ls -Altr` &nbsp; -- mix and sort by time modified reversed<br/>
+* `ls -AlS` &nbsp;&nbsp; -- mix and sort by size<br/>
+* `ls -AlSr` &nbsp; -- mix and sort by size reversed<br/>
