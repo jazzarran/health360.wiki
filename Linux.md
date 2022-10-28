@@ -46,7 +46,7 @@
 * `ls *[![:digit:]].dat` &nbsp; -- list all not ending with a number<br/>
 * `ls [[:alnum:]]*.dat` &nbsp; -- list all starting with alphanumeric<br/>
 * `ls [[:alpha:]]*.dat` &nbsp; -- list all starting with alpha<br/>
-* `ls [[:lower:]888]*.dat` &nbsp; -- list all starting with lower and ending with 888<br/>
+* `ls [[:lower:]888]*.dat` &nbsp; -- list all starting with lowercase or ending with 888<br/>
 
 
 
