@@ -38,13 +38,13 @@
 * `rm -f myDir1` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -- force delete i.e. opposite of interactive<br/>
 * `rm -rf myDir1`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -- mix<br/><br/>
 * `touch file9.dat file99.dat file888.dat 888.dat file999.dat File.dat file9999.dot`<br/>
-* `ls file*` &nbsp; -- <br/>
-* `ls file*.dat` &nbsp; -- <br/>
-* `ls file???.dat` &nbsp; -- <br/>
-* `ls file[0-9][0-9][0-9].dat` &nbsp; -- <br/>
-* `ls [[:upper:]]*.dat` &nbsp; -- <br/>
-* `ls *[![:digit:]].dat` &nbsp; -- <br/>
-* `ls [[:lower:]888]*.dat` &nbsp; -- <br/>
+* `ls file*` &nbsp; -- list all starting with file pattern<br/>
+* `ls file*.dat` &nbsp; -- list all starting with file and ending with .dat pattern<br/>
+* `ls file???.dat` &nbsp; -- list all having 3 characters after file<br/>
+* `ls file[0-9][0-9][0-9].dat` &nbsp; -- list all having 3 digits after file<br/>
+* `ls [[:upper:]]*.dat` &nbsp; -- list all starting with uppercase<br/>
+* `ls *[![:digit:]].dat` &nbsp; -- list all not ending with a number<br/>
+* `ls [[:lower:]888]*.dat` &nbsp; -- list all starting with lower and ending with 888<br/>
 
 
 
