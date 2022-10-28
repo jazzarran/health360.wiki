@@ -32,4 +32,5 @@
 * `cp -r myDir1 myDir2` &nbsp; -- recursively copy subFolders within myDir1<br/>
 * `mv myFile1 myDir1`<br/>
 * `mv myFile2 myFile3 myDir1`<br/>
+* `mv -i myFile1 myDir1` -- if myFile1 exists in destination than a prompt shows up <br/>
 
