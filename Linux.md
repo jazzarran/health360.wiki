@@ -1,2 +1,3 @@
-> Aha
-* `az login`<br/>
+> Basic
+* `date`<br/>
+* `cal`<br/>
