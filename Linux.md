@@ -33,9 +33,9 @@
 * `mv myFile1 myDir1`<br/>
 * `mv myFile2 myFile3 myDir1`<br/>
 * `mv -i myFile1 myDir1` -- if myFile1 exists in destination than a prompt shows up <br/>
-* `rm -r myDir1` &nbsp; -- if myFile1 exists in destination than a prompt shows up <br/>
-* `rm -i myDir1` &nbsp; -- if myFile1 exists in destination than a prompt shows up <br/>
-* `rm -f myDir1` &nbsp; -- if myFile1 exists in destination than a prompt shows up <br/>
-* `rm -rf myDir1` -- if myFile1 exists in destination than a prompt shows up <br/>
+* `rm -r myDir1` &nbsp; -- recursively delete subdirectories<br/>
+* `rm -i myDir1` &nbsp; -- interactively i.e. with prompt delete<br/>
+* `rm -f myDir1` &nbsp; -- force delete i.e. opposite of interactive<br/>
+* `rm -rf myDir1` -- mix<br/>
 
 
