@@ -28,14 +28,14 @@
 * `mkdir myDir2 myDir3`<br/>
 * `cp myFile1 myDir1`<br/>
 * `cp myFile2 myFile3 myDir1`<br/>
-* `cp -i myFile1 myDir1` -- if myFile1 exists in destination than a prompt shows up <br/>
-* `cp -r myDir1 myDir2` &nbsp; -- recursively copy subFolders within myDir1<br/>
+* `cp -i myFile1 myDir1` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -- if myFile1 exists in destination than a prompt shows up <br/>
+* `cp -r myDir1 myDir2` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -- recursively copy subFolders within myDir1<br/>
 * `mv myFile1 myDir1`<br/>
 * `mv myFile2 myFile3 myDir1`<br/>
-* `mv -i myFile1 myDir1` -- if myFile1 exists in destination than a prompt shows up <br/>
-* `rm -r myDir1` &nbsp; -- recursively delete subdirectories<br/>
-* `rm -i myDir1` &nbsp; -- interactively i.e. with prompt delete<br/>
-* `rm -f myDir1` &nbsp; -- force delete i.e. opposite of interactive<br/>
-* `rm -rf myDir1` -- mix<br/>
+* `mv -i myFile1 myDir1` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -- if myFile1 exists in destination than a prompt shows up <br/>
+* `rm -r myDir1` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -- recursively delete subdirectories<br/>
+* `rm -i myDir1` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -- interactively i.e. with prompt delete<br/>
+* `rm -f myDir1` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -- force delete i.e. opposite of interactive<br/>
+* `rm -rf myDir1`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -- mix<br/>
 
 
