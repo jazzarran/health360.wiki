@@ -42,8 +42,10 @@
 * `ls file*.dat` &nbsp; -- list all starting with file and ending with .dat pattern<br/>
 * `ls file???.dat` &nbsp; -- list all having 3 characters after file<br/>
 * `ls file[0-9][0-9][0-9].dat` &nbsp; -- list all having 3 digits after file<br/>
-* `ls [[:upper:]]*.dat` &nbsp; -- list all starting with uppercase<br/>
+* `ls [[:upper:]]*.dat` &nbsp;&nbsp; -- list all starting with uppercase<br/>
 * `ls *[![:digit:]].dat` &nbsp; -- list all not ending with a number<br/>
+* `ls [[:alnum:]]*.dat` &nbsp; -- list all starting with alphanumeric<br/>
+* `ls [[:alpha:]]*.dat` &nbsp; -- list all starting with alpha<br/>
 * `ls [[:lower:]888]*.dat` &nbsp; -- list all starting with lower and ending with 888<br/>
 
 
