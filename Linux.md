@@ -42,9 +42,9 @@
 * `ls file*.dat` &nbsp; -- <br/>
 * `ls file???.dat` &nbsp; -- <br/>
 * `ls file[0-9][0-9][0-9].dat` &nbsp; -- <br/>
-* `ls [[:upper:]]*` &nbsp; -- <br/>
-* `ls *[![:digit:]]` &nbsp; -- <br/>
-* `ls [[:lower:]888]*` &nbsp; -- <br/>
+* `ls [[:upper:]]*.dat` &nbsp; -- <br/>
+* `ls *[![:digit:]].dat` &nbsp; -- <br/>
+* `ls [[:lower:]888]*.dat` &nbsp; -- <br/>
 
 
 
