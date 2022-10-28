@@ -23,3 +23,6 @@
 * `ls -Altr` &nbsp; -- mix and sort by time modified reversed<br/>
 * `ls -AlS` &nbsp;&nbsp;&nbsp; -- mix and sort by size<br/>
 * `ls -AlSr` &nbsp; -- mix and sort by size reversed<br/>
+> Files and Directories
+* `mkdir myDir1` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -- list all files including hidden files<br/>
+* `mkdir myDir2 myDir3` -- list all files including hidden files<br/>
