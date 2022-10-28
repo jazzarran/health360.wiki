@@ -24,5 +24,10 @@
 * `ls -AlS` &nbsp;&nbsp;&nbsp; -- mix and sort by size<br/>
 * `ls -AlSr` &nbsp; -- mix and sort by size reversed<br/>
 > Files and Directories
-* `mkdir myDir1` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -- list all files including hidden files<br/>
-* `mkdir myDir2 myDir3` -- list all files including hidden files<br/>
+* `mkdir myDir1`<br/>
+* `mkdir myDir2 myDir3`<br/>
+* `cp myFile1 myDir1`<br/>
+* `cp myFile2 myFile3 myDir1`<br/>
+* `cp -i myFile1 myDir1` -- if myFile1 exists in destination than a prompt shows up <br/>
+* `cp -r myDir1 myDir2` &nbsp; -- recursively copy subFolders within myDir1<br/>
+
