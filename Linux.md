@@ -11,10 +11,10 @@
 * `cd /`<br/>
 * `cd ~username`<br/>
 * `cd -`<br/>
-> Basic
-* ``<br/>
-* ``<br/>
-* ``<br/>
-* ``<br/>
-* ``<br/>
-* ``<br/>
+> List
+* `ls -a`<br/>
+* `ls -h`<br/>
+* `ls -l`<br/>
+* `ls -r`<br/>
+* `ls -S`<br/>
+* `ls -t`<br/>
