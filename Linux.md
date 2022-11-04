@@ -71,6 +71,10 @@
 * `man ls` -- display programs manual<br/>
 * `apropos partition` -- search manual pages for close match related commands<br/>
 * `whatis ls` -- one liner description from manual page<br/>
+* `info ls` -- GNU project equivalent of man pages<br/>
+* `alias fooFunction='cd /usr; ls; cd-';` -- create custom command using alias command<br/>
+* `fooFunction` -- <br/>
+
 
 
 
