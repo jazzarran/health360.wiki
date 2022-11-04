@@ -74,6 +74,8 @@
 * `info ls` -- GNU project equivalent of man pages<br/>
 * `alias fooFunction='cd /usr; ls; cd-';` -- create custom command using alias command<br/>
 * `fooFunction` -- invoke fooFunction<br/>
+* `type fooFunction`<br/>
+* `unalias fooFunction`<br/>
 
 
 
