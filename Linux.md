@@ -50,11 +50,11 @@
 * `ls [[:alpha:]]*.dat` &nbsp; -- list all starting with alpha<br/>
 * `ls [[:lower:]888]*.dat` &nbsp; -- list all starting with lowercase or ending with 888<br/>
 > Hard and Symbolic Links
-* `touch fun`<br/> -- can create hardlink only for files
+* `touch fun` -- can create hardlink only for files <br/> 
 * `ln fun hardlink1`<br/>
 * `ln fun hardlink2`<br/>
-* `ls -li`<br/> -- inode numbers will be the same for original and hardlinks
-* `touch sun`<br/> -- can create softlinks for files and directories
+* `ls -li` -- inode numbers will be the same for original and hardlinks <br/> 
+* `touch sun` -- can create softlinks for files and directories <br/>
 * `ln -s sun softlink1`<br/>
 * `ln -s sun softlink2`<br/>
 * `ln -l`<br/>
