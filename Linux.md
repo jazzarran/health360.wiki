@@ -57,6 +57,7 @@
 * `touch sun`<br/>
 * `ln -s sun softlink1`<br/>
 * `ln -s sun softlink2`<br/>
+* `ln -l`<br/>
 
 
 
