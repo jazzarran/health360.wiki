@@ -5,6 +5,8 @@
 * `free -h`<br/>
 * `exit`<br/>
 * `pwd`<br/>
+* `pwd`<br/>
+* `cd .`<br/>
 * `cd ..`<br/>
 * `cd`<br/>
 * `cd ~`<br/>
