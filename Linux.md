@@ -60,6 +60,10 @@
 * `ln -l`<br/>
 * `rm sun`<br/>
 * `ln -l` -- notice broken links<br/>
+> Commands
+* `type cp` -- executable under usr/bin <br/> 
+* `type cd` -- shell built-in <br/>
+* `type ls` -- alias to another function 'ls --color=auto' <br/>
 
 
 
