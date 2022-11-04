@@ -66,6 +66,13 @@
 * `type ls` -- alias to another function 'ls --color=auto' <br/>
 * `which ls` -- location of executables<br/>
 * `which cd` -- not for location of shell built-ins/aliases so errors out<br/>
+* `help cd` -- help for shell built-ins<br/> 
+* `mkdir --help` -- help for executables<br/>
+* `man ls` -- display programs manual<br/>
+* `apropos partition` -- search manual pages for close match related commands<br/>
+* `whatis ls` -- one liner description from manual page<br/>
+
+
 
 
 
