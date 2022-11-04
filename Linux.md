@@ -49,6 +49,14 @@
 * `ls [[:alnum:]]*.dat` &nbsp; -- list all starting with alphanumeric<br/>
 * `ls [[:alpha:]]*.dat` &nbsp; -- list all starting with alpha<br/>
 * `ls [[:lower:]888]*.dat` &nbsp; -- list all starting with lowercase or ending with 888<br/>
+> Hard and Symbolic Links
+* `touch fun`<br/>
+* `ln fun hardlink1`<br/>
+* `ln fun hardlink2`<br/>
+* `ls -li`<br/>
+* `touch sun`<br/>
+* `ln -s sun softlink1`<br/>
+* `ln -s sun softlink2`<br/>
 
 
 
