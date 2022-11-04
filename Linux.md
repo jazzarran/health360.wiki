@@ -58,6 +58,8 @@
 * `ln -s sun softlink1`<br/>
 * `ln -s sun softlink2`<br/>
 * `ln -l`<br/>
+* `rm sun`<br/>
+* `ln -l` -- notice broken links<br/>
 
 
 
