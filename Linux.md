@@ -64,6 +64,8 @@
 * `type cp` -- executable under usr/bin <br/> 
 * `type cd` -- shell built-in <br/>
 * `type ls` -- alias to another function 'ls --color=auto' <br/>
+* `which ls` -- location of executables<br/>
+* `which cd` -- not for location of shell built-ins/aliases so errors out<br/>
 
 
 
