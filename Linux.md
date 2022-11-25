@@ -78,7 +78,10 @@
 * `unalias fooFunction`<br/>
 * `alias` -- see all aliases defined in the system<br/>
 > Redirection
-* `tbd` -- tbd <br/>
+* `ls /usr/bin > ls-output.dat` -- redirecting output to file instead of default stdout i.e. screen<br/>
+* `> someFile.dat` -- empties if file exists or creates new. use with caution use touch instead in case of new files
+* `date >> now.dat` -- >> appends instead of overwriting
+
 
 
 
