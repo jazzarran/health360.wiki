@@ -80,11 +80,17 @@
 * `alias` -- see all aliases defined in the system<br/>
 > Redirection
 * `ls /usr/bin > ls-output.dat` -- redirecting output to file instead of default stdout i.e. screen<br/>
-* `ls /nonExistantFolder 2> errors.dat` -- pipe output to standard display and errors to errors.dat
-* `ls /nonExistantFolder 1> results.dat 2> errors.dat` -- pipe output to results.dat and errors to errors.dat
-* `ls /nonExistantFolder &> log.dat` -- pipe output and errors to log.dat
+* `ls /someFolder 2> errors.dat` -- pipe output to standard display and errors to errors.dat
+* `ls /someFolder 1> results.dat 2> errors.dat` -- pipe output to results.dat and errors to errors.dat
+* `ls /someFolder &> log.dat` -- pipe output and errors to log.dat
 * `> someFile.dat` -- empties if file exists or creates new. use with caution use touch instead for file creation
 * `date >> now.dat` -- >> appends instead of overwriting
+* `ls /someFolder &>> log.dat` -- pipe output and errors to log.dat (in append mode)
+* `ls /someFolder 2> /dev/null` -- do nothing / silent / suppress / send to bit bucket i.e. /dev/null
+* `cat someFile1.dat someFile2.dat` -- cats i.e. concatenates. takes inputs files and pipes to stdout 
+* `cat someFile1.dat someFile2.dat > someFile3.dat` -- cats i.e. concatenates. takes inputs files and pipes to someFile3.dat
+* `cat > newFile.dat` -- creates new file. what you type i.e. stdin gets pushed into newFile.dat
+* `cat` -- collects keyboard input and echoes back to screen on CTRL-D i.e. collect from default and output to default
 
  
 
