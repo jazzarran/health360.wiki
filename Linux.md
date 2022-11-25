@@ -79,8 +79,8 @@
 * `alias` -- see all aliases defined in the system<br/>
 > Redirection
 * `ls /usr/bin > ls-output.dat` -- redirecting output to file instead of default stdout i.e. screen<br/>
-* `ls /nonExistantFolder 2> errors.dat` -- pipe output to standard display and errors to error.dat
-* `ls /nonExistantFolder 1> results.dat 2> errors.dat` -- pipe output to results.dat and errors to error.dat
+* `ls /nonExistantFolder 2> errors.dat` -- pipe output to standard display and errors to errors.dat
+* `ls /nonExistantFolder 1> results.dat 2> errors.dat` -- pipe output to results.dat and errors to errors.dat
 * `ls /nonExistantFolder &> log.dat` -- pipe output and errors to log.dat
 * `> someFile.dat` -- empties if file exists or creates new. use with caution use touch instead for file creation
 * `date >> now.dat` -- >> appends instead of overwriting
