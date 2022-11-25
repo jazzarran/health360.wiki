@@ -100,7 +100,10 @@
 * `grep MYPATTERN myFile -i` -- ignore case
 * `grep myPattern myFile -v` -- print all that does not match the pattern
 * `ls /usr/bin | grep zip` -- grep with piped output
-
+* `head -n 40 /var/log/messages` -- print first 40 lines of file (default is 10)
+* `tail -n 40 /var/log/messages` -- print last 40 lines of file (default is 10)
+* `tail -f /var/log/messages` -- tail file (default last 10 lines)
+* `tail -f -n 40 /var/log/messages` -- mix
 
 
  
