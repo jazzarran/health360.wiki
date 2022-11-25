@@ -92,6 +92,10 @@
 * `cat file1.dat file2.dat > file3.dat` -- cats i.e. concatenates. takes inputs files and pipes to someFile3.dat
 * `cat > newFile.dat` -- creates new file. what you type i.e. stdin gets pushed into newFile.dat
 * `cat` -- collects keyboard input and echo back to screen on Ctrl-D (twice) i.e. collect from default and output to default
+* `ls -l /usr/bin | less` -- | is the pipe operator. pipe output to less program
+* `ls -l /usr/bin | sort | uniq | less` -- mix
+* `wc myFile.dat` -- prints number of lines, words and size in bytes 
+
 
  
 
