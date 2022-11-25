@@ -94,7 +94,7 @@
 * `cat` -- collects keyboard input and echo back to screen on Ctrl-D (twice) i.e. collect from default and output to default
 * `ls -l /usr/bin | less` -- | is the pipe operator. pipe output to less program
 * `ls -l /usr/bin | sort | uniq | less` -- mix
-<br>
+<br/>
 * `wc myFile.dat` -- prints number of lines, words and size in bytes 
 * `grep myPattern myFile` -- simple pattern match. myPattern can be regex
 * `grep MYPATTERN myFile -i` -- ignore case
