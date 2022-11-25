@@ -100,8 +100,8 @@
 * `grep MYPATTERN myFile -i` -- ignore case
 * `grep myPattern myFile -v` -- print all that does not match the pattern
 * `ls /usr/bin | grep zip` -- grep with piped output
-* `head -n 20 /var/log/messages` -- print first 20 lines of file (default is 10)
-* `tail -n 20 /var/log/messages` -- print last 20 lines of file (default is 10)
+* `head -n 25 /var/log/messages` -- print first 25 lines of file (default is 10)
+* `tail -n 25 /var/log/messages` -- print last 25 lines of file (default is 10)
 * `tail -f /var/log/messages` -- tail file (default last 10 lines)
 * `tail -f -n 25 /var/log/messages` -- mix
 
