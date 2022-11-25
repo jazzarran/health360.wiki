@@ -103,7 +103,11 @@
 * `head -n 25 /var/log/messages` -- print first 25 lines of file (default is 10)
 * `tail -n 25 /var/log/messages` -- print last 25 lines of file (default is 10)
 * `tail -f /var/log/messages` -- tail file (default last 10 lines)
-* `tail -f -n 25 /var/log/messages` -- mix
+* `tail -f -n 25 /var/log/messages` -- mix<br/><br/>
+> Expansion
+* `tbd` -- tbd
+* `tbd` -- tbd 
+
 
 
  
