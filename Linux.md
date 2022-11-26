@@ -151,8 +151,8 @@
 * `chmod go=rw mySpecialFileOrDir` -- set read/execute permissions to group and others
 * `chmod u+x,go=rw mySpecialFileOrDir` -- mix
 <br/><br/>
-* `tbd` -- tbd
-* `tbd` -- tbd
+* `umask` -- displays default umask value. 
+* `umask 0002` -- set to a different value than defaults of the distribution
 * `tbd` -- tbd
 > Processes
 * `tbd` -- tbd
