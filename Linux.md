@@ -105,8 +105,14 @@
 * `tail -f /var/log/messages` -- tail file (default last 10 lines)
 * `tail -f -n 25 /var/log/messages` -- mix<br/><br/>
 > Expansion
-* `tbd` -- tbd
-* `tbd` -- tbd 
+* `echo aha`
+* `echo $USER` -- parameter expansion
+* `printenv | less`
+* `echo $((2 + 2))` -- arithmatic expansion
+* `mkdir archives_{2010..2020}_{01..12}` -- brace expansion
+* `ls -l $(which chmod)` -- command substitution. shortcut for directory listing without knowing actual location  
+* `file $(ls -d /usr/bin/* | grep zip)` -- bit more complex command substitution 
+ 
 
 
 
