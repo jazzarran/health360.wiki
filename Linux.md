@@ -151,7 +151,7 @@
 * `chmod go=rw mySpecialFileOrDir` -- set read/execute permissions to group and others
 * `chmod u+x,go=rw mySpecialFileOrDir` -- mix
 <br/><br/>
-* `umask` -- displays default umask value. 
+* `umask` -- displays default umask value. if default file mode is rw-rw-rw- then the 000000010 essential negates the original bits 
 * `umask 0002` -- set to a different value than defaults of the distribution
 * `tbd` -- tbd
 > Processes
