@@ -106,6 +106,7 @@
 * `tail -f -n 25 /var/log/messages` -- mix<br/><br/>
 > Expansion
 * `echo aha`
+* `echo "preserve my white   spaces"`
 * `echo $USER` -- parameter expansion
 * `printenv | less`
 * `echo $((2 + 2))` -- arithmatic expansion
