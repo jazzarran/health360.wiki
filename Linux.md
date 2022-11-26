@@ -153,6 +153,7 @@
 <br/><br/>
 * `umask` -- default value. if default mode is rw-rw-rw- then say umask of 0022 (000010010) will negate the original bits 
 * `umask 0002` -- set to a different value than defaults of the distribution
+<br/><br/>
 * `su user` -- start shell as another user
 * `su -l user` -- start shell as another user. -l loads the user's env and working dir is changed to user's home dir
 * `su` -- short for su superuser i.e. su root
