@@ -108,6 +108,7 @@
 * `echo aha`
 * `echo "preserve my white   spaces"`
 * `echo $USER` -- parameter expansion
+* `echo 'someText $USER $((2+2))` -- suppress expansion
 * `printenv | less`
 * `echo $((2 + 2))` -- arithmatic expansion
 * `mkdir archives_{2010..2020}_{01..12}` -- brace expansion
