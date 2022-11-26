@@ -143,6 +143,7 @@
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `g` -- group
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `o` -- others i.e. world
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `a` -- all combined
+<br/>
 * `chmod u+x mySpecialFileOrDir` -- add execute permissions to owner
 * `chmod u-x mySpecialFileOrDir` -- remove execute permissions from owner
 * `chmod a+x mySpecialFileOrDir` -- add execute permissions to all
