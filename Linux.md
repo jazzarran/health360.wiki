@@ -121,7 +121,18 @@
 * `CTRL-A` -- move cursor to beginning of line
 * `CTRL-E` -- move cursor to end of line
 * `script myScript.dat` -- record an entire shell session and store in file
- 
+> Permissions
+* `tbd` -- tbd
+* `tbd` -- tbd
+* `tbd` -- tbd
+* `tbd` -- tbd
+* `tbd` -- tbd
+> Processes
+* `tbd` -- tbd
+* `tbd` -- tbd
+* `tbd` -- tbd
+* `tbd` -- tbd
+* `tbd` -- tbd 
 
 
 
