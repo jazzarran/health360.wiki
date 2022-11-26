@@ -122,6 +122,21 @@
 * `CTRL-E` -- move cursor to end of line
 * `script myScript.dat` -- record an entire shell session and store in file
 > Permissions
+* `id`
+* `vi /etc/passwd` -- list users
+* `vi /etc/group` -- list groups
+* `vi /etc/shadow` -- list password file
+* `ls -al` <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `-` -- @ first character denotes regular file type  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `d` -- @ first character denotes directory type  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `l` -- first character denotes symbolic link file type  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `r` -- for files: allows read   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `w` -- for files: allows write but no renaming or delete (unless allowed at directory level)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `x` -- for files: allows execute for script files ('r' must also be set)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `r` -- for directories: allows directory contents listing ('x' must also be set)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `w` -- for directories: allows files to be created, renamed or deleted ('x' must alos be set)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `x` -- for directories: allows a directory to be entered
+* `tbd` -- tbd
 * `tbd` -- tbd
 * `tbd` -- tbd
 * `tbd` -- tbd
