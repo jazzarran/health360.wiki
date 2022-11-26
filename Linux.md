@@ -139,10 +139,10 @@
 * `chmod 755 mySpecialFile.dat` -- set permissions using octal
 * `chmod 755 mySpecialDir.dat` -- set permission using octal
 * `chmod symbolic_notation mySpecialFileorDir` -- set permission using symbolic notation
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `u` -- user i.e. owner
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `g` -- group
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `o` -- others i.e. world
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `a` -- all combined
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `u` -- user i.e. owner
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `g` -- group
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `o` -- others i.e. world
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `a` -- all combined
 * `chmod u+x mySpecialFileOrDir` -- tbd
 * `chmod u-x mySpecialFileOrDir` -- tbd
 * `chmod +x mySpecialFileOrDir` -- tbd
