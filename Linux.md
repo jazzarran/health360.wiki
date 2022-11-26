@@ -114,7 +114,13 @@
 * `echo $((2 + 2))` -- arithmatic expansion
 * `mkdir archives_{2010..2020}_{01..12}` -- brace expansion
 * `ls -l $(which chmod)` -- command substitution. shortcut for directory listing without knowing actual location  
-* `file $(ls -d /usr/bin/* | grep zip)` -- bit more complex command substitution 
+* `file $(ls -d /usr/bin/* | grep zip)` -- bit more complex command substitution<br/><br/>
+> Misc
+* `clear`
+* `history | less`
+* `CTRL-A` -- move cursor to beginning of line
+* `CTRL-E` -- move cursor to end of line
+* `script myScript.dat` -- record an entire shell session and store in file
  
 
 
