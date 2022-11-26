@@ -136,7 +136,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `r` -- for directories: allows directory contents listing ('x' must also be set)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `w` -- for directories: allows files to be created/renamed/deleted ('x' must also be set)
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `x` -- for directories: allows a directory to be entered
-<br/>
 * `chmod 755 mySpecialFile.dat` -- set permissions using octal
 * `chmod 755 mySpecialDir.dat` -- set permission using octal
 * `chmod symbolic_notation mySpecialFileorDir` -- set permission using symbolic notation
