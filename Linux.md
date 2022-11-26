@@ -136,9 +136,21 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `r` -- for directories: allows directory contents listing ('x' must also be set)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `w` -- for directories: allows files to be created/renamed/deleted ('x' must also be set)
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `x` -- for directories: allows a directory to be entered
-* `tbd` -- tbd
-* `tbd` -- tbd
-* `tbd` -- tbd
+<br/>
+* `chmod 755 mySpecialFile.dat` -- set permissions using octal
+* `chmod 755 mySpecialDir.dat` -- set permission using octal
+* `chmod symbolic_notation mySpecialFileorDir` -- set permission using symbolic notation
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `u` -- user i.e. owner
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `g` -- group
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `o` -- others i.e. world
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `a` -- all combined
+* `chmod u+x mySpecialFileOrDir` -- tbd
+* `chmod u-x mySpecialFileOrDir` -- tbd
+* `chmod +x mySpecialFileOrDir` -- tbd
+* `chmod o-rw mySpecialFileOrDir` -- tbd
+* `chmod go=rw mySpecialFileOrDir` -- tbd
+* `chmod u+x,go=rw mySpecialFileOrDir` -- tbd
+<br/><br/>
 * `tbd` -- tbd
 * `tbd` -- tbd
 * `tbd` -- tbd
