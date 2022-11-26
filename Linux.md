@@ -153,7 +153,9 @@
 <br/><br/>
 * `umask` -- default value. if default mode is rw-rw-rw- then say umask of 0022 (000010010) will negate the original bits 
 * `umask 0002` -- set to a different value than defaults of the distribution
-* `tbd` -- tbd
+* `su -l user` -- start a shell as another user. -l loads the user's environment and working dir is changed to user's home dir
+* `su` -- short for su superuser i.e. su root
+* `su -` -- short of su -l superuser i.e. su -l root
 > Processes
 * `tbd` -- tbd
 * `tbd` -- tbd
