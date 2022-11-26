@@ -143,12 +143,13 @@
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `g` -- group
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `o` -- others i.e. world
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `a` -- all combined
-* `chmod u+x mySpecialFileOrDir` -- tbd
-* `chmod u-x mySpecialFileOrDir` -- tbd
-* `chmod +x mySpecialFileOrDir` -- tbd
-* `chmod o-rw mySpecialFileOrDir` -- tbd
-* `chmod go=rw mySpecialFileOrDir` -- tbd
-* `chmod u+x,go=rw mySpecialFileOrDir` -- tbd
+* `chmod u+x mySpecialFileOrDir` -- add execute permissions to owner
+* `chmod u-x mySpecialFileOrDir` -- remove execute permissions from owner
+* `chmod a+x mySpecialFileOrDir` -- add execute permissions to all
+* `chmod +x mySpecialFileOrDir` -- add execute permissions to all
+* `chmod o-rw mySpecialFileOrDir` -- remove read/execute permissions from others
+* `chmod go=rw mySpecialFileOrDir` -- set read/execute permissions to group and others
+* `chmod u+x,go=rw mySpecialFileOrDir` -- mix
 <br/><br/>
 * `tbd` -- tbd
 * `tbd` -- tbd
