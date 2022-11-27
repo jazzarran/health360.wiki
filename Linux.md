@@ -12,7 +12,6 @@
 * `cd /`<br/>
 * `cd ~username`<br/>
 * `cd -`<br/>
-<br/>
 > List
 * `ls -a` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-- list all files including hidden files<br/>
 * `ls -A` &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-- same as previos but skips listing the current and parent directory<br/>
@@ -25,7 +24,6 @@
 * `ls -Altr` &nbsp; -- mix and sort by time modified reversed<br/>
 * `ls -AlS` &nbsp;&nbsp;&nbsp; -- mix and sort by size<br/>
 * `ls -AlSr` &nbsp; -- mix and sort by size reversed<br/>
-<br/>
 > Files and Directories
 * `mkdir myDir1`<br/>
 * `mkdir myDir2 myDir3`<br/>
@@ -52,7 +50,6 @@
 * `ls [[:alnum:]]*.dat` &nbsp; -- list all starting with alphanumeric<br/>
 * `ls [[:alpha:]]*.dat` &nbsp; -- list all starting with alpha<br/>
 * `ls [[:lower:]888]*.dat` &nbsp; -- list all starting with lowercase or ending with 888<br/>
-<br/>
 > Hard and Symbolic Links
 * `touch fun` -- can create hardlink only for files <br/> 
 * `ln fun hardlink1`<br/>
@@ -64,7 +61,6 @@
 * `ln -l`<br/>
 * `rm sun`<br/>
 * `ln -l` -- notice broken links<br/>
-<br/>
 > Commands
 * `type chmod` -- executable under usr/bin <br/> 
 * `type cd` -- shell built-in <br/>
@@ -82,7 +78,6 @@
 * `type fooFunction`<br/>
 * `unalias fooFunction`<br/>
 * `alias` -- see all aliases defined in the system<br/>
-<br/>
 > Redirection
 * `ls /usr/bin > ls-output.dat` -- redirecting output to file instead of default stdout i.e. screen<br/>
 * `ls /someFolder 2> errors.dat` -- pipe output to standard display and errors to errors.dat
@@ -108,8 +103,7 @@
 * `head -n 25 /var/log/messages` -- print first 25 lines of file (default is 10)
 * `tail -n 25 /var/log/messages` -- print last 25 lines of file (default is 10)
 * `tail -f /var/log/messages` -- tail file (default last 10 lines)
-* `tail -f -n 25 /var/log/messages` -- mix<br/><br/>
-<br/>
+* `tail -f -n 25 /var/log/messages` -- mix<br/>
 > Expansion
 * `echo aha`
 * `echo "preserve my white   spaces"`
@@ -120,14 +114,14 @@
 * `echo $((2 + 2))` -- arithmatic expansion
 * `mkdir archives_{2010..2020}_{01..12}` -- brace expansion
 * `ls -l $(which chmod)` -- command substitution. shortcut for directory listing without knowing actual location  
-* `file $(ls -d /usr/bin/* | grep zip)` -- bit more complex command substitution<br/><br/>
+* `file $(ls -d /usr/bin/* | grep zip)` -- bit more complex command substitution<br/>
 > Misc
 * `clear`
 * `history | less`
 * `CTRL-A` -- move cursor to beginning of line
 * `CTRL-E` -- move cursor to end of line
 * `script myScript.dat` -- record an entire shell session and store in file
-<br/><br/>
+<br/>
 > Permissions
 * `id`
 * `vi /etc/passwd` -- list users
@@ -172,7 +166,7 @@
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `visudo` -- as root open the /etc/sudoers file and locate wheel group that grants sudo access
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod --append -G wheel username` -- add user to the wheel group
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `id username` -- verification step. now the user will be able to execeute all admin commands
-<br/><br/>
+<br/>
 > Processes
 * `tbd` -- tbd
 * `tbd` -- tbd
