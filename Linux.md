@@ -121,7 +121,6 @@
 * `CTRL-A` -- move cursor to beginning of line
 * `CTRL-E` -- move cursor to end of line
 * `script myScript.dat` -- record an entire shell session and store in file
-<br/>
 > Permissions
 * `id`
 * `vi /etc/passwd` -- list users
@@ -166,7 +165,6 @@
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `visudo` -- as root open the /etc/sudoers file and locate wheel group that grants sudo access
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod --append -G wheel username` -- add user to the wheel group
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `id username` -- verification step. now the user will be able to execeute all admin commands
-<br/>
 > Processes
 * `tbd` -- tbd
 * `tbd` -- tbd
