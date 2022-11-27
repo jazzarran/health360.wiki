@@ -168,7 +168,7 @@
 <br/><br/>
 * steps to grant unprivileged users to run select administrative commands (example yum)
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `mkdir -p /etc/sudoers.d/` -- create new directory
-<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `visudo -f /etc/sudoers.d/sarah` -- create new file in directory
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `visudo -f /etc/sudoers.d/username` -- create new file in directory
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `username localhost.localdomain = /usr/bin/yum` -- adding permission to run yum
 > Processes
 * `tbd` -- tbd
