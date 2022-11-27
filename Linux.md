@@ -170,7 +170,7 @@
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `mkdir -p /etc/sudoers.d/` -- create new directory
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `visudo -f /etc/sudoers.d/username` -- create new file in directory
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `username localhost.localdomain = /usr/bin/yum` -- adding permission to run yum
-<br/><br/>
+<br/>
 <br/>`chown bob someFile.dat` -- changes owner from current owner to user bob
 <br/>`chown bob:users someFile.dat` -- same as above plus group owner to users
 <br/>`chown :admins someFile.dat` -- changes group owner to admins and file owner is unchanged
