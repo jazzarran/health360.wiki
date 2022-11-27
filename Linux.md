@@ -175,6 +175,8 @@
 <br/>`chown bob:users someFile.dat` -- same as above plus group owner to users
 <br/>`chown :admins someFile.dat` -- changes group owner to admins and file owner is unchanged
 <br/>`chown bob: someFile.dat` -- changes file owner from current to bob and changes group owner to login group of bob
+<br/>`passwd` -- to change the password for current user
+<br/>`passwd username` -- to change the password for a particular user as root user
 > Processes
 * `tbd` -- tbd
 * `tbd` -- tbd
