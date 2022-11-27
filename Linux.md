@@ -158,6 +158,17 @@
 * `su -l user` -- start shell as another user. -l loads the user's env and working dir is changed to user's home dir
 * `su` -- short for su superuser i.e. su root
 * `su -` -- short of su -l superuser i.e. su -l root
+* `sudo someScript` -- regular user can run someScript if configured by admin i.e. superuser in sudoers file 
+* `sudo -l` -- sudo privileges granted to current user
+<br/><br/>
+* steps to grant sudo access to an user i.e. to execute all administrative commands
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `visudo` -- as root open the /etc/sudoers file and locate wheel group that grants sudo access
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `` -- 
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `a` -- all combined
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `a` -- all combined
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `a` -- all combined
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `a` -- all combined
+
 > Processes
 * `tbd` -- tbd
 * `tbd` -- tbd
