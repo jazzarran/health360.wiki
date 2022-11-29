@@ -166,7 +166,7 @@
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod --append -G wheel username` -- add user to the wheel group
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `id username` -- verification step. now the user will be able to execeute all admin commands
 <br/><br/>
-* steps to grant unprivileged users to run select administrative commands (example yum)
+* steps to grant unprivileged users to run select administrative commands
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `mkdir -p /etc/sudoers.d/` -- create new directory
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `visudo -f /etc/sudoers.d/username` -- create new file in directory
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `username ALL=(root) /usr/bin/yum` -- adding permission to run yum
