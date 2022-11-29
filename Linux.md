@@ -174,28 +174,28 @@
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `visudo -c /etc/sudoers.d/username` -- validate user specific sudoers file
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `visudo -c` -- validate all sudoer config files
 <br/><br/>
-`chown bob someFile.dat` -- changes owner from current owner to user bob
-<br/>`chown bob:users someFile.dat` -- same as above plus group owner to users
-<br/>`chown :admins someFile.dat` -- changes group owner to admins and file owner is unchanged
-<br/>`chown bob: someFile.dat` -- changes file owner from current to bob and changes group owner to login group of bob
+* `chown bob someFile.dat` -- changes owner from current owner to user bob
+* `chown bob:users someFile.dat` -- same as above plus group owner to users
+* `chown :admins someFile.dat` -- changes group owner to admins and file owner is unchanged
+* `chown bob: someFile.dat` -- changes file owner from current to bob and changes group owner to login group of bob
 <br/><br/>
-`useradd userName`
-<br/>`userdel userName`
-<br/>`passwd` -- to change the password for current user
-<br/>`passwd userName` -- to change the password for a particular user as root user
-<br/>`groupadd groupName`
-<br/>`groupmod --new-name oldGrpName newGrpName`  
-<br/>`groupdel groupName`
-<br/>`vi /etc/group`
-<br/>`chage -l username` -- password reset/expiry information
-<br/>`usermod [options] username` -- some options below
+* `useradd userName`
+* `userdel userName`
+* `passwd` -- to change the password for current user
+* `passwd userName` -- to change the password for a particular user as root user
+* `groupadd groupName`
+* `groupmod --new-name oldGrpName newGrpName`  
+* `groupdel groupName`
+* `vi /etc/group`
+* `chage -l username` -- password reset/expiry information
+* `usermod [options] username` -- some options below <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -d /var/www/ username` -- modify home directory  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -e 2022-10-30 username` -- modify password expiry  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -g newPrimaryGroup username` -- modify primary group  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -G addtlnSuppGroup username` -- add secondary group (but removes existing)   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -aG addtlnSuppGroup username` -- add secondary group (appends instead of overriding) 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -c "FirstName LastName" username` -- add comment  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -l newUserName oldUserName` -- change loginname 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -aG addtlnSuppGroup username` -- add secondary group (appends instead of overriding) <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -c "FirstName LastName" username` -- add comment<br/> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -l newUserName oldUserName` -- change loginname<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -L username` -- lock a user 
 > Processes
 * `tbd` -- tbd
