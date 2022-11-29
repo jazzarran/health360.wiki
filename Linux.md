@@ -204,13 +204,8 @@
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `chown :music /usr/local/share/Music` -- associate new group
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `chmod 775 /usr/local/share/Music` -- ensure group members have read and write access
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `chmod g+s /usr/local/share/Music` -- setgid on dir to ensure files/subfolders get created with owner as 'music' 
-<br/>
 > Processes
 * `tbd` -- tbd
-* `tbd` -- tbd
-* `tbd` -- tbd
-* `tbd` -- tbd
-* `tbd` -- tbd 
 
 
 
