@@ -197,7 +197,14 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -aG addtlnSuppGroup username` -- add secondary group (appends instead of overriding) <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -c "FirstName LastName" username` -- add comment<br/> 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -l newUserName oldUserName` -- change loginname<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -L username` -- lock a user 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -L username` -- lock a user<br/><br/>
+* example steps to create a common shareable folder between users
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `mkdir /usr/local/share/Music` -- create new dir
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `groupadd music` -- create new group whose members can access
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `chown :music /usr/local/share/Music` -- associate new group
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `chmod 775 /usr/local/share/Music` -- ensure group members have read and write access
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `chmod g+s /usr/local/share/Music` -- set setgid on dir to ensure files / subfolders get created with group owner as 'music' instead of group primary of user 
+<br/>
 > Processes
 * `tbd` -- tbd
 * `tbd` -- tbd
