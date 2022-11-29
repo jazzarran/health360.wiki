@@ -179,15 +179,24 @@
 <br/>`chown :admins someFile.dat` -- changes group owner to admins and file owner is unchanged
 <br/>`chown bob: someFile.dat` -- changes file owner from current to bob and changes group owner to login group of bob
 <br/><br/>
-`useradd userName` -- to add a new user
-<br/>`userdel userName` -- to change the password for current user
+`useradd userName`
+<br/>`userdel userName`
 <br/>`passwd` -- to change the password for current user
 <br/>`passwd userName` -- to change the password for a particular user as root user
 <br/>`groupadd groupName`
 <br/>`groupmod --new-name oldGrpName newGrpName`  
 <br/>`groupdel groupName`
-<br/>`groupdel groupName`
-<br/>`vi /etc/group` 
+<br/>`vi /etc/group`
+<br/>`chage -l username` -- password reset/expiry information
+<br/>`usermod [options] username` -- some options below
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -d /var/www/ username` -- modify home directory  
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -e 2022-10-30 username` -- modify password expiry  
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -g newPrimaryGroup username` -- modify primary group  
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -G addtlnSuppGroup username` -- add secondary group (but removes existing)   
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -aG addtlnSuppGroup username` -- add secondary group (appends instead of overriding) 
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -c "FirstName LastName" username` -- add comment  
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -l newUserName oldUserName` -- change loginname 
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -L username` -- lock a user 
 > Processes
 * `tbd` -- tbd
 * `tbd` -- tbd
