@@ -170,6 +170,7 @@
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `mkdir -p /etc/sudoers.d/` -- create new directory
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `visudo -f /etc/sudoers.d/username` -- create new file in directory
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `username ALL=(root) /usr/bin/yum` -- adding permission to run yum
+<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `username ALL=(root) /usr/bin/yum, /sbin/useradd` -- adding multiple permissions
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `visudo -c /etc/sudoers.d/username` -- validate user specific sudoers file
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `visudo -c` -- validate all sudoer config files
 <br/><br/>
