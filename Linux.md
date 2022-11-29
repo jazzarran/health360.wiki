@@ -186,7 +186,6 @@
 * `groupadd groupName`
 * `groupmod --new-name oldGrpName newGrpName`  
 * `groupdel groupName`
-* `vi /etc/group`
 * `chage -l username` -- password reset/expiry information
 * `id` -- info of current user
 * `id username` -- info of username
