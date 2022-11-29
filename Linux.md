@@ -179,9 +179,15 @@
 <br/>`chown :admins someFile.dat` -- changes group owner to admins and file owner is unchanged
 <br/>`chown bob: someFile.dat` -- changes file owner from current to bob and changes group owner to login group of bob
 <br/><br/>
-`useradd username` -- to add a new user
+`useradd userName` -- to add a new user
+<br/>`userdel userName` -- to change the password for current user
 <br/>`passwd` -- to change the password for current user
-<br/>`passwd username` -- to change the password for a particular user as root user
+<br/>`passwd userName` -- to change the password for a particular user as root user
+<br/>`groupadd groupName`
+<br/>`groupmod --new-name oldGrpName newGrpName`  
+<br/>`groupdel groupName`
+<br/>`groupdel groupName`
+<br/>`vi /etc/group` 
 > Processes
 * `tbd` -- tbd
 * `tbd` -- tbd
