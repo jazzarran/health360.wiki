@@ -188,6 +188,8 @@
 * `groupdel groupName`
 * `vi /etc/group`
 * `chage -l username` -- password reset/expiry information
+* `id` -- info of current user
+* `id username` -- info of username
 * `usermod [options] username` -- some options below <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -d /var/www/ username` -- modify home directory  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `usermod -e 2022-10-30 username` -- modify password expiry  
