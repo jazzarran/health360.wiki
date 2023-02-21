@@ -232,9 +232,12 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `9` -- Force Kill (terminated by kernel instead of the process so proper cleanup may not occur) 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `19` -- Stop (stopped by kernel and not the process)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `20` -- Stop - same as Ctrl-Z (stop by process / process may choose to ignore)
- * `killall name...` -- send kill command to multiple processes matching a program name
-
-
+* `killall name...` -- send kill command to multiple processes matching a program name
+* `sudo halt` or `sudo shutdown -h now` 
+* `sudo poweroff`
+* `sudo reboot` or `sudo shutdown -h now`
+* `sudo shutdown` 
+* `man shutdown` -- you can specify more options with shutdown like delayed shutdown, etc - check man page
 
 
 
