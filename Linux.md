@@ -219,11 +219,20 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `VSZ` -- Virtual Memory size<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `RSS` -- Resident set size. This is the amount of physical memory (RAM) used by process in kilobytes<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `START` -- Time when the process started<br/>
-
-
-
-
- 
+* `top` -- dynamic / 2 part system summary followed by a table of processes sorted by CPU activity
+* `top &` -- run in the background by adding a '&' at the end
+* `jobs` -- will show the 'top' job running in the background
+* `fg %1` -- will bring the 'top' job to the foreground
+* `Ctrl-C` -- will terminate the process
+* `Ctrl-Z` -- will stop the foreground process instead of terminating and following step will start in the background
+* `bg %1` -- start the stopped process in the background
+* `kill PID` -- kill a process (note: kill doesn't actually kill but sends signals to the programs - signal types below)
+* `kill -signal PID` -- kill a process 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `2` -- Interrupt - same as Ctrl-C
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `9` -- Force Kill (terminated by kernel instead of the process so proper cleanup may not occur) 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `19` -- Stop (stopped by kernel and not the process)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `20` -- Stop - same as Ctrl-Z (stop by process / process may choose to ignore)
+ * `killall name...` -- send kill command to multiple processes matching a program name
 
 
 
