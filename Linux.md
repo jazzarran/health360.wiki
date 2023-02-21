@@ -205,7 +205,14 @@
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `chmod 775 /usr/local/share/Music` -- ensure group members have read and write access
 <br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `chmod g+s /usr/local/share/Music` -- setgid on dir to ensure files/subfolders get created with owner as 'music' 
 > Processes
-* `tbd` -- tbd
+* `ps` -- process(es) associated with the current terminal session
+* `ps x | less` -- show all processes<br/>
+* `ps aux | less` -- show all processes with more detailed info<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `R` -- Running<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `S` -- Sleeping...waiting for an event such as a keystroke or a network packet<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `D` -- Uninterruptible sleep...waiting for I/O such as a disk drive<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `R` -- Stopped...the process has been instructed to be stopped<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `R` -- A defunct or a zombie process<br/>
 
 
 
