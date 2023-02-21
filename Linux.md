@@ -207,12 +207,19 @@
 > Processes
 * `ps` -- process(es) associated with the current terminal session
 * `ps x | less` -- show all processes<br/>
-* `ps aux | less` -- show all processes with more detailed info<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `R` -- Running<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `S` -- Sleeping...waiting for an event such as a keystroke or a network packet<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `D` -- Uninterruptible sleep...waiting for I/O such as a disk drive<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `R` -- Stopped...the process has been instructed to be stopped<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `R` -- A defunct or a zombie process<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `T` -- Stopped...the process has been instructed to be stopped<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `Z` -- A defunct or a zombie process<br/>
+* `ps aux | less` -- show all processes with more detailed info<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `USER` -- User ID of the owner of the process<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `%CPU` -- CPU Usage<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `%MEM` -- Memory Usage<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `VSZ` -- Virtual Memory size<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `RSS` -- Resident set size. This is the amount of physical memory (RAM) used by process in kilobytes<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `START` -- Time when the process started<br/>
+
 
 
 
