@@ -244,7 +244,7 @@
 * `printenv USER` -- print a specific variable<br/>
 * `echo $HOME` -- print a specific variable<br/>
 * `alias` -- to print aliases since printenv and set do not spit out aliases <br/>
-* Start up / Environment files read during login 
+* Start up / Environment files read during login <br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `vi /etc/profile` -- (Interactive i.e. Login Shell) global configuration script that applies to all users<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `vi ~/.bash_profile` -- (Interactive i.e. Login Shell) specific to a user. can extent or overrise settings in the global configuration script<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `vi ~/.bash_login` -- (Interactive i.e. Login Shell) read if .bash_profile is not found<br/>
