@@ -244,13 +244,13 @@
 * `printenv USER` -- print a specific variable<br/>
 * `echo $HOME` -- print a specific variable<br/>
 * `alias` -- to print aliases since printenv and set do not spit out aliases <br/>
-* Start up / Environment files read during login <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `vi /etc/profile` -- (Interactive i.e. Login Shell) global configuration script that applies to all users<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `vi ~/.bash_profile` -- (Interactive i.e. Login Shell) specific to a user. can extend or override settings set globally<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `vi ~/.bash_login` -- (Interactive i.e. Login Shell) read if .bash_profile is not found<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `vi ~/.profile` -- (Interactive i.e. Login Shell) read if neither .bash_profile or bash_login is found<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `vi /etc/bash.bashrc` -- (Non Interactive i.e. Non Login Shell) <br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `vi ~/.bashrc` -- (Non Interactive i.e. Non Login Shell) <br/>
+* Start up / Environment configuration files read <br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `vi /etc/profile` -- by Interactive i.e. Login Shells - global configuration script that applies to all users<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `vi ~/.bash_profile` -- by Interactive i.e. Login Shells - specific to a user - can extend or override settings set globally<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `vi ~/.bash_login` -- by Interactive i.e. Login Shell - read if .bash_profile is not found<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `vi ~/.profile` -- by Interactive i.e. Login Shells - read if neither .bash_profile or bash_login is found<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `vi /etc/bash.bashrc` -- by Non Interactive i.e. Non Login Shell - global configuration script that applies to all users<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `vi ~/.bashrc` -- Non Interactive i.e. Non Login Shells - specific to a user - can extend or override settings set globally <br/>
 
 
 
