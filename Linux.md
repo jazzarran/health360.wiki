@@ -252,7 +252,33 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `vi /etc/bash.bashrc` -- by Non Interactive i.e. Non Login Shell - global config script that applies to all users<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; `vi ~/.bashrc` -- Non Interactive i.e. Non Login Shells - specific to a user - can extend or override global settings<br/>
 * `source ~/.bash_profile` or `source ~/.bashrc`  -- entries to take effect immediately<br/>
-
+> Vi Cheatsheet
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
+* ``  -- 
 
 
 
