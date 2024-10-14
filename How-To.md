@@ -1,1 +1,1 @@
-### [Install Airflow](https://github.com/jazzarran/health360-wiki/wiki/Install Airflow)
+### [Install Airflow](https://github.com/jazzarran/health360-wiki/wiki/Install-Airflow)
