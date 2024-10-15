@@ -1,5 +1,5 @@
 > Install Python
-* Download python installer from https://www.python.org/downloads/
+* Download python installer from https://www.python.org/downloads/ <br/><br/>
 * Configure Path <br/>
 `which python3` <br/>
 `vi ~/.bash_profile` <br/>
@@ -7,8 +7,7 @@
 `alias pip='pip3'` <br/>
 `PYTHON_PATH="/Library/Frameworks/Python.framework/Versions/3.13/bin/python3"` <br/>
 `export PYTHON_PATH` <br/>
-`source ~/.bash_profile` 
-* `python3 --version` -- confirm install
-
+`source ~/.bash_profile` <br/><br/>
+* `python --version` -- confirm install
 > Install Airflow
 * `ls -a` TBD<br/>
