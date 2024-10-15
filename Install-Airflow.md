@@ -1,5 +1,5 @@
 > Install Python
-* Download python installer from https://www.python.org/downloads/ <br/><br/>
+* Download python installer from https://www.python.org/downloads/ -- _Note: Ensure Airflow supports the python version first_<br/><br/>
 * Configure Path <br/>
 `which python3` <br/>
 `vi ~/.bash_profile` <br/>
