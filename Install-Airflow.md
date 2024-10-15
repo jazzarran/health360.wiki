@@ -9,7 +9,7 @@
 `export PYTHON_PATH` <br/>
 `source ~/.bash_profile` <br/><br/>
 * `python --version` -- confirm install
-> Install Airflow
+> Install / Start Airflow
 * `cd ~/Software`<br/>
 * `python -m venv airflow-venv`<br/>
 * `pip install apache-airflow`<br/>
@@ -17,5 +17,10 @@
 * `airflow users create --username admin --password admin --firstname admin --lastname admin --role Admin --email admin@example.org`<br/>
 * `airflow users list`<br/>
 * `airflow webserver -p 8080 -D & airflow scheduler -D &`<br/>
+> Stop Airflow
+* `ps aux | grep airflow`<br/>
+* `kill $(ps aux | grep airflow | awk '{print $2}')  `<br/>
+
+
 
 
