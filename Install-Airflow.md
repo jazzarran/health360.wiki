@@ -18,9 +18,10 @@
 * `airflow users list`<br/>
 * `airflow webserver -p 8080 -D & airflow scheduler -D &`<br/>
 * Validate access @ http://localhost:8080/home
-> Stop Airflow
+> Stop / Uninstall Airflow
 * `ps aux | grep airflow`<br/>
-* `kill $(ps aux | grep airflow | awk '{print $2}')  `<br/>
+* `kill $(ps aux | grep airflow | awk '{print $2}')`<br/>
+* `pip uninstall apache-airflow`<br/> 
 
 
 
