@@ -16,6 +16,6 @@
 * `airflow db migrate`<br/>
 * `airflow users create --username admin --password admin --firstname admin --lastname admin --role Admin --email admin@example.org`<br/>
 * `airflow users list`<br/>
-* `airflow webserver -p 8080 & airflow scheduler &`<br/>
+* `airflow webserver -p 8080 -D & airflow scheduler -D &`<br/>
 
 
