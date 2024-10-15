@@ -5,7 +5,7 @@
 `vi ~/.bash_profile` <br/>
 `alias python='python3'` <br/>
 `alias pip='pip3'` <br/>
-`PYTHON_PATH="/Library/Frameworks/Python.framework/Versions/3.13/bin/python3` <br/>
+`PYTHON_PATH="/Library/Frameworks/Python.framework/Versions/3.13/bin/python3"` <br/>
 `export PYTHON_PATH` <br/>
 `source ~/.bash_profile` 
 * `python3 --version` -- confirm install
