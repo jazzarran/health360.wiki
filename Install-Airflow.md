@@ -21,7 +21,9 @@
 > Stop / Uninstall Airflow
 * `ps aux | grep airflow`<br/>
 * `kill $(ps aux | grep airflow | awk '{print $2}')`<br/>
+
 * `pip uninstall apache-airflow`<br/> 
+*  Ensure the `~/airflow` containing the db/logs/config is also deleted<br/> 
 
 
 
