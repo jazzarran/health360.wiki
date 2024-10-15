@@ -10,4 +10,5 @@
 `source ~/.bash_profile` <br/><br/>
 * `python --version` -- confirm install
 > Install Airflow
-* `ls -a` TBD<br/>
+* `cd ~/Software`<br/>
+* `python -m venv airflow-venv`<br/>
