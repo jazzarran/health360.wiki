@@ -20,7 +20,8 @@
 * Validate access @ http://localhost:8080/home
 > Stop / Uninstall Airflow
 * `ps aux | grep airflow`<br/>
-* `kill $(ps aux | grep airflow | awk '{print $2}')`<br/><br/>
+* `kill $(ps aux | grep airflow | awk '{print $2}')`
+* `cat airflow-scheduler.pid | xargs kill` -- incase above stmt is not killing the scheduler<br/><br/>
 * `pip uninstall apache-airflow`<br/> 
 *  Ensure the `~/airflow` containing the db/logs/config is also deleted<br/> 
 
