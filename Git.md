@@ -35,6 +35,9 @@
 * `git tag -a v1.2 9fceb02` -- tag a particular commit <br/>
 * `git tag`<br/> -- show all tags
 * `git show v1.5`<br/> -- show info on a particular tag
+* `git push origin v1.5`<br/> -- tag need to be pushed to remote in a similar way
+
+
 
 
 
