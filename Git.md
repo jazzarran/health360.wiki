@@ -22,10 +22,10 @@
 * `git commit --amend`-- use if forgot to stage items in prev commit - last commit gets squashed/combined <br/>
 
 > Remote Commands
-* `` -- <br/>
-* `` -- <br/>
-* `` -- <br/>
-* `` -- <br/>
+* `git remote -v` -- view info on remote servers. Note: git clone implicitly adds origin remote for you<br/>
+* `git fetch` -- <br/>
+* `git pull` -- git fetch + git merge i.e. get latest of all remotes + merge current<br/>
+* `git pull origin <branch>` -- git fetch + git merge for a single <branch><br/>
 * `` -- <br/>
 
 
