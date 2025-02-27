@@ -23,9 +23,21 @@
 
 > Remote Commands
 * `git remote -v` -- view info on remote servers. Note: git clone implicitly adds origin remote for you<br/>
+* `git remote show origin` -- detailed remote / local repos view<br/>
 * `git fetch` -- <br/>
 * `git pull` -- git fetch + git merge i.e. get latest of all remotes + merge current<br/>
-* `git pull origin <branch>` -- git fetch + git merge for a single <branch><br/>
-* `` -- <br/>
+* `git pull origin <branch>` -- git fetch + git merge for a single branch<br/>
+* `git push origin main` -- push to remote<br/>
+
+> Tags
+* `git tag -a v1.4 -m "my version 1.4"` -- create an annotated tag<br/>
+* `git tag v1.5` -- create a lightweight tag<br/>
+* `git tag -a v1.2 9fceb02` -- tag a particular commit <br/>
+* `git tag`<br/> -- show all tags
+* `git show v1.5`<br/> -- show info on a particular tag
+
+
+
+
 
 
