@@ -9,6 +9,7 @@
 * `git init` <br/><br/>
 * `git add . ` -- move from untracked to staging area<br/>
 * `git commit -m 'Initial Commit' ` -- commit from staging area to local git repository<br/>
+* `git commit -a -m 'Initial Commit' ` -- add/commit in one shot<br/>
 * `git status` -- high level changes of untracked vs staged vs committed<br/>
 * `git status -s` -- super high level changes of untracked vs staged vs committed<br/>
 * `git diff` -- detailed changes of untracked vs committed<br/>
