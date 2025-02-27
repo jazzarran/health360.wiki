@@ -9,10 +9,10 @@
 * `git init` <br/>
 * `git add . ` -- move from untracked to staging area<br/>
 * `git commit -m 'Initial Commit' ` -- commit from staging area to local git repository<br/>
-* `git status` <br/>
-* `git status -s` <br/>
-* `git diff` -- if you want to glance at what changed within the files too (untracked vs committed)<br/>
-* `git diff --staged` -- if you want to glance at what changed within the files too<br/>
+* `git status` -- high level changes of untracked vs staged vs committed<br/>
+* `git status -s` -- super high level changes of untracked vs staged vs committed<br/>
+* `git diff` -- detailed changes of untracked vs committed<br/>
+* `git diff --staged` -- detailed changes of staged and committed<br/>
 
 > Repository Misc
 * `touch .gitignore` -- add to this files to not track<br/>
