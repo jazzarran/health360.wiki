@@ -6,7 +6,7 @@
 * `git config --global user.email email@test.org`<br/>
 > Repository Commands
 * `git clone <url>` <br/>
-* `git init` <br/>
+* `git init` <br/><br/>
 * `git add . ` -- move from untracked to staging area<br/>
 * `git commit -m 'Initial Commit' ` -- commit from staging area to local git repository<br/>
 * `git status` -- high level changes of untracked vs staged vs committed<br/>
