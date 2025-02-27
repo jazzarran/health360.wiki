@@ -4,7 +4,7 @@
 * `git config --list`<br/>
 * `git config --global user.name "John Doe"`<br/>
 * `git config --global user.email email@test.org`<br/>
-> Repository Commands
+> Local Repository Commands
 * `git clone <url>` <br/>
 * `git init` <br/><br/>
 * `git add . ` -- move from untracked to staging area<br/>
@@ -21,7 +21,11 @@
 * `git log`<br/>
 * `git commit --amend`-- use if forgot to stage items in prev commit - last commit gets squashed/combined <br/>
 
-> Repository Misc
-* `touch .gitignore` -- add to this files to not track<br/>
+> Remote Commands
+* `` -- <br/>
+* `` -- <br/>
+* `` -- <br/>
+* `` -- <br/>
+* `` -- <br/>
 
 
