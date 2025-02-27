@@ -14,6 +14,8 @@
 * `git status -s` -- super high level changes of untracked vs staged vs committed<br/>
 * `git diff` -- detailed changes of untracked vs committed<br/>
 * `git diff --staged` -- detailed changes of staged and committed<br/>
+* `rm fileName.dat` -- removes file from tracking<br/>
+* `git rm fileName.dat` -- removes file from tracking and add change reflected in the staging area<br/>
 
 > Repository Misc
 * `touch .gitignore` -- add to this files to not track<br/>
