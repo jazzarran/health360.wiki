@@ -16,6 +16,8 @@
 * `git diff --staged` -- detailed changes of staged and committed<br/>
 * `rm fileName.dat` -- removes file from tracking<br/>
 * `git rm fileName.dat` -- removes file from tracking and add change reflected in the staging area<br/><br/>
+* `git restore someFile.dat` -- reverts the change<br/>
+* `git restore --staged someFile.dat` -- unstages the file, but keeps the changes<br/>
 * `git log`<br/>
 * `git commit --amend`-- use if forgot to stage items in prev commit - last commit gets squashed/combined <br/>
 
