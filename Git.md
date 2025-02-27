@@ -15,7 +15,9 @@
 * `git diff` -- detailed changes of untracked vs committed<br/>
 * `git diff --staged` -- detailed changes of staged and committed<br/>
 * `rm fileName.dat` -- removes file from tracking<br/>
-* `git rm fileName.dat` -- removes file from tracking and add change reflected in the staging area<br/>
+* `git rm fileName.dat` -- removes file from tracking and add change reflected in the staging area<br/><br/>
+* `git log`<br/>
+* `git commit --amend`-- use if forgot to stage any items needed for current commit - last commit gets squashed/combined <br/>
 
 > Repository Misc
 * `touch .gitignore` -- add to this files to not track<br/>
