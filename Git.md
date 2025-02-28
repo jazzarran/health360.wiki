@@ -37,6 +37,9 @@
 * `git show v1.5` -- show info on a particular tag <br/>
 * `git push origin v1.5` -- tag need to be pushed to remote in a similar way <br/>
 
+> Branching
+* `git branch -a` <br/>
+* `git checkout -b <new-branch-name>` <br/>
 
 
 
