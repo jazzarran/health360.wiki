@@ -22,6 +22,15 @@
 * `print(f"Hello {name.rstrip().removesuffix("Junior")}!")`
 * `print(f"Hello {name.strip().removeprefix("Mr.").removesuffix("Junior")}!")` -- this still holds on to the single whitespace after Mr.
 * `print(f"Hello {name.lstrip().removeprefix("Mr.").rstrip().removesuffix("Junior").strip()}!")` 
+* `# some comment` 
+> Numbers
+* `my_integer = 6` <br/>
+* `my_float = 6.0` <br/>
+* `MY_CONSTANT = 42` <br/>
+* `MY_LARGE_CONSTANT_SIMPLER = 14_000_000`
+* `print(my_integer/2)` -- integer/integer results in a float <br/>
+
+
 
 
 
