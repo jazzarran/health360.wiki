@@ -21,7 +21,7 @@
 * `print(f"Hello {name.lstrip().removeprefix("Mr.")}!")`
 * `print(f"Hello {name.rstrip().removesuffix("Junior")}!")`
 * `print(f"Hello {name.strip().removeprefix("Mr.").removesuffix("Junior")}!")` -- this still holds on to the single whitespace after Mr.
-* `print(f"Hello {name.lstrip().removeprefix("Mr.").rstrip().removesuffix("Junior").strip()}!")`
+* `print(f"Hello {name.lstrip().removeprefix("Mr.").rstrip().removesuffix("Junior").strip()}!")` 
 
 
 
