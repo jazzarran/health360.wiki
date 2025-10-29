@@ -29,6 +29,8 @@
 * `MY_CONSTANT = 42` <br/>
 * `MY_LARGE_CONSTANT_SIMPLER = 14_000_000`
 * `print(my_integer/2)` -- integer/integer results in a float <br/>
+* `my_int_1 = 0, my_int_2 = 0, my_int_3 = 0` -- multiple assignmentss in same line<br/>
+
 
 
 
