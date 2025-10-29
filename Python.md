@@ -10,5 +10,7 @@
 * `print(name.lower())` <br/>
 * `first_name = "abra"` <br/>
 * `last_name = "cadabra"` <br/>
-* `print(f"{first_name} {last_name}")` <br/>
+* `print(f"{first_name.title()} {last_name.title()}")` -- f-strings <br/>
+* `print(f"Hello {name.title()}, How do you pronounce \"Shenanigans\"?")` -- f-strings with " or '<br/>
+* `print(f'Hello {name.title()}, How do you pronounce \'Shenanigans\'?')` -- f-strings with " or '<br/>
 
