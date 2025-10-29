@@ -3,3 +3,12 @@
 * `python3 name_of_python_file.py` -- run a python file file<br/>
 * `print("Hello World")`<br/>
 * `print('Hello World')`<br/>
+> Strings
+* `name = "abra cadabra"` <br/>
+* `print(name.title())` <br/>
+* `print(name.upper())` <br/>
+* `print(name.lower())` <br/>
+* `first_name = "abra"` <br/>
+* `last_name = "cadabra"` <br/>
+* `print(f"{first_name} {last_name}")` <br/>
+
