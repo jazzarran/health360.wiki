@@ -43,6 +43,10 @@
 * `yet_to_host_city = olympic_hosts_2000_to_2030.pop()` # pop (remove) the last one with a handle to the item<br/>
 * `chinese_hosted = olympic_hosts_2000_to_2030.pop(2)` # pop (remove) by position with a handle to the item<br/>
 * `olympic_hosts_2000_to_2030.remove("London")` # pop (remove) by value<br/>
+* `olympic_hosts_2000_to_2030.sort()` # sort <br/>
+* `olympic_hosts_2000_to_2030.sort(reverse = True)` # sort in reverse order <br/>
+* `print(sorted(olympic_hosts_2000_to_2030))` # sort but changes not permanent <br/>
+* `print(len(olympic_hosts_2000_to_2030))`
 
 
 
