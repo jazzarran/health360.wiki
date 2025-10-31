@@ -46,6 +46,7 @@
 * `olympic_hosts_2000_to_2030.sort()` # sort <br/>
 * `olympic_hosts_2000_to_2030.sort(reverse = True)` # sort in reverse order <br/>
 * `print(sorted(olympic_hosts_2000_to_2030))` # sort but changes not permanent <br/>
+* `print(sorted(olympic_hosts_2000_to_2030, reverse=True))` # sort but changes not permanent <br/>
 * `print(len(olympic_hosts_2000_to_2030))`
 
 
