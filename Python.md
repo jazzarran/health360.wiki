@@ -74,20 +74,20 @@ print(min(my_list))
 print(max(my_list))
 print(sum(my_list))
 
-# simple flavor 
+# Simple flavor 
 squares1=[]
 for item in range(1,11):
     squares1.append(item ** 2)
 
 print(squares1)
 
-# list comprehension flavor
+# List comprehension flavor
 squares2 = [value ** 2 for value in range(1,11)]
 print(squares2)
 
 ```
 ```
-# slicing operations on lists
+# Slicing operations on lists
 numbers = [100, 200, 300, 400, 500, 600]
 print(numbers)
 print(numbers[2:4]) # prints [300, 400]
