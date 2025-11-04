@@ -48,6 +48,41 @@
 * `print(sorted(olympic_hosts_2000_to_2030))` # sort but changes not permanent <br/>
 * `print(sorted(olympic_hosts_2000_to_2030, reverse=True))` # sort but changes not permanent <br/>
 * `print(len(olympic_hosts_2000_to_2030))`
+```
+# Loop thru Lists.
+pizzas = ["Pepperoni", "MeatLovers", "Cheese"]
+
+for pizza in pizzas:
+    print(f"I love {pizza} Pizza.")
+
+print("\nI just love Pizzas!")
+```
+```
+# Range
+for value in range(1, 6):
+    print(f"#: {value}")
+
+for value in range(2, 11, 2):
+    print(f"Even#: {value}")
+```
+```
+# List + Range
+my_list = list(range(1,11))
+print(my_list)
+
+print(min(my_list))
+print(max(my_list))
+print(sum(my_list))
+
+squares=[]
+for item in range(1,11):
+    squares.append(item ** 2)
+
+print(squares)
+
+```
+
+
 
 
 
