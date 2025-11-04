@@ -74,11 +74,16 @@ print(min(my_list))
 print(max(my_list))
 print(sum(my_list))
 
-squares=[]
+# simple flavor 
+squares1=[]
 for item in range(1,11):
-    squares.append(item ** 2)
+    squares1.append(item ** 2)
 
-print(squares)
+print(squares1)
+
+# list comprehension flavor
+squares2 = [value ** 2 for value in range(1,11)]
+print(squares2)
 
 ```
 
