@@ -86,8 +86,18 @@ squares2 = [value ** 2 for value in range(1,11)]
 print(squares2)
 
 ```
+```
+numbers = [100, 200, 300, 400, 500, 600]
+print(numbers)
+print(numbers[2:4]) # prints [300, 400]
+print(numbers[:4]) # prints [100, 200, 300, 400]
+print(numbers[4:]) # prints [500, 600]
+print(numbers[-3:]) # prints [400, 500, 600]
 
-
+print("printing the first 3 numbers")
+for number in numbers[:3]:
+    print(number)
+```
 
 
 
