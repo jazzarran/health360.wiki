@@ -103,6 +103,13 @@ for number in numbers[:3]:
 list1 = ["Pizza", "Burger", "Hot Dogs"]
 list2 = list1[:]
 ```
+```
+# Tuples - immutable lists
+dimensions = (100, 200, 300, 400, 500, 600)
+print(dimensions)
+dimensions[0] = 999 # this will result in an error
+dimensions = (999, 200, 300, 400, 500, 600) # can do this instead
+```
 
 
 
