@@ -98,6 +98,10 @@ print(numbers[-3:]) # prints [400, 500, 600]
 print("\nprinting the first 3 numbers")
 for number in numbers[:3]:
     print(number)
+
+# Make a duplicate copy of a list using slicing
+list1 = ["Pizza", "Burger", "Hot Dogs"]
+list2 = list1[:]
 ```
 
 
