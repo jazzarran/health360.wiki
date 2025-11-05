@@ -133,12 +133,14 @@ else:
     print(f"{number1} is odd")
 
 # if-elif-else stmt
-if (number1 == number2):
-    print(f"{number1} is equal to {number2}")
-elif (number1 > number2):
-    print(f"{number1} is greater than {number2}")
-elif (number1 < number2):
-    print(f"{number1} is lesser than {number2}")
+temperature = 28
+
+if temperature > 30:
+    print("It's a hot day.")
+elif temperature > 20:
+    print("It's a pleasant day.")
+else:
+    print("It's a cool day.")
 
 # nested if
 ...
