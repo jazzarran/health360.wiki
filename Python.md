@@ -56,6 +56,13 @@ for pizza in pizzas:
     print(f"I love {pizza} Pizza.")
 
 print("\nI just love Pizzas!")
+
+print("\nDo you have Pepperoni pizza?")
+if ("Pepperoni" in pizzas):
+    print("Yes")
+else:
+    print("No")
+
 ```
 ```
 # Range
