@@ -14,7 +14,7 @@
 * `print(f"Hello {name.title()}, How do you pronounce \"Shenanigans\"?")` # f-strings with " or '<br/>
 * `print(f'Hello {name.title()}, How do you pronounce \'Shenanigans\'?')` # f-strings with " or '<br/>
 * `print("Shopping List: \n\t 1. something \n\t 2. otherthing \n\t 3. someotherthing")`
-* `name = "   Mr. Abra Cadabra  "` <br/>
+* `name = "   Mr. Abra Cadabra Junior"` <br/>
 * `print(f"Hello {name.lstrip()}!")`
 * `print(f"Hello {name.rstrip()}!")`
 * `print(f"Hello {name.strip()}!")`
