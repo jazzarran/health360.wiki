@@ -1,3 +1,3 @@
-### [Linux Cheatsheet](https://github.com/jazzarran/health360-wiki/wiki/Linux)
-### [Git Cheatsheet](https://github.com/jazzarran/health360-wiki/wiki/Git)
-### [Python Cheatsheet](https://github.com/jazzarran/health360-wiki/wiki/Python)
+### [Linux Cheatsheet](https://jazzarran.github.io/cheat-sheets/linux-cheat-sheet.html)
+### [Git Cheatsheet](https://jazzarran.github.io/cheat-sheets/git-cheat-sheet.html)
+### [Python Cheatsheet](https://jazzarran.github.io/cheat-sheets/python-cheat-sheet.html)
